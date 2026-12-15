@@ -157,7 +157,6 @@ Imagine a student registers on our AI Skill & Career Management Platform.
 This makes it easier to work with database records as Java objects instead of writing raw SQL for every operation.
 
 
-//Part 2
 ## Part 2: Mapping Fields and Columns
 
 ### 1. What is column mapping?
@@ -327,9 +326,6 @@ private String email;
 ```
 
 These annotations validate application data when validation is triggered, usually on a request DTO using `@Valid`. The database uniqueness constraint is still necessary because `@Email` does not prevent duplicate emails.
-
-
-//Part 3
 
 
 # **Lesson 2.13 — Part 3: Primary Keys and Generated IDs**
@@ -733,7 +729,7 @@ Remember this simple rule:
 
 **Java:** `AssessmentResult` has a `User` field mapped with `@ManyToOne` and `@JoinColumn`.
 
-//Part 5
+
 # 2. Lesson 2.13 — Part 5: Understanding @OneToMany
 ## 1. What is `@OneToMany`?
 In our previous lesson, we learned:
@@ -883,7 +879,6 @@ We'll map these additional relationships when we work with the relevant entities
 #### One important rule to remember:
 In our bidirectional User–AssessmentResult relationship, AssessmentResult owns the relationship because it contains the foreign key.
 
-//Part 6 and 7
 # Part 6 — Many-to-Many Relationships
 A `Many-to-Many` relationship means:
 - One User can have many Skills.
@@ -969,8 +964,6 @@ We can use the same approach for:
 **Important:** Since `UserSkill` has extra data, such as `proficiencyLevel`, mapping it as a separate entity is more suitable than a simple `@ManyToMany`.
 
 One database improvement: if we use the generated id in `UserSkill`, add a unique constraint on `(user_id, skill_id)` so the same skill isn't accidentally assigned to the same user twice.
-
-//Part 8,9 and 10
 
 ## **Part 8 — JSON Serialization Pitfalls**
 

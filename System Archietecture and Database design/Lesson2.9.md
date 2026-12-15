@@ -244,7 +244,7 @@ Users ↔ Skills
 ### Why do we need juction/join table in DBMS?.Explain me with a simple example.
 
 We need a junction table (also called a join, bridge, or associative table) in a Database Management System (DBMS) to model a many-to-many relationship between two tables.
-Relational databases cannot directly link two tables if multiple rows in the first table relate to multiple rows in the second table. Attempting to do so by stuffing multiple values into a single column violates database design rules, while creating duplicate rows leads to massive data redundancy. A junction table solves this by breaking the many-to-many relationship into two clean, manageable one-to-many relationships.
+Relational databases cannot directly link two tables if multiple rows in the first table relate to multiple rows in the second table. <mark>Attempting to do so by stuffing multiple values into a single column violates database design rules, while creating duplicate rows leads to massive data redundancy</mark>. A junction table solves this by <mark>breaking the many-to-many relationship into two clean, manageable one-to-many relationships</mark>.
 
 ------------------------------
 ## 💡 A Simple Example: Students and Courses
@@ -256,6 +256,7 @@ Let's look at a school database:
 This is a classic many-to-many relationship.
 ## Step 1: The Two Main Tables
 First, we have our primary tables, which only hold unique information about the entities themselves.
+
 Students Table
 
 | student_id (PK) | student_name |

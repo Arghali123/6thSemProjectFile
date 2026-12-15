@@ -1,0 +1,14 @@
+Q1. What is the purpose of the PostgreSQL JDBC Driver?
+->it Enables Java-to-PostgreSQL communication
+
+Q2. What is the difference between Spring Data JPA and Hibernate?
+
+Q3. Explain the following database URL:
+jdbc:postgresql://localhost:5432/ai_skill_db
+
+
+Q4. What is the purpose of spring.jpa.hibernate.ddl-auto=update?
+
+Q5. What is HikariCP, and why does Spring Boot use it?
+
+Q6. Suppose Spring Boot shows Connection refused when connecting to PostgreSQL. What could be the reason?

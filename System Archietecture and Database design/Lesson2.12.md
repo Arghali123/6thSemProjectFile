@@ -1,5 +1,4 @@
 # 2.12 — Designing the Complete Database Schema
-// Part1
 This is a **major lesson** because we're now going to combine what you've learned:
 
 ```text
@@ -52,7 +51,7 @@ But **don't assume this is our final table list yet**. We'll derive it carefully
 
 ---
 
-//Part 2
+
 # 2.12 Part 2 — Primary Keys, Foreign Keys & Relationships
 
 Now we'll take our candidate tables and determine:
@@ -290,7 +289,7 @@ We'll design this carefully in the next parts.
 
 ---
 
-//Part 3
+
 # 2.12 Part 3 — Designing the Remaining Tables and Their Attributes
 
 Now we will decide what information each table should store.
@@ -389,8 +388,6 @@ Our project may eventually need a separate table to map careers to required skil
 
 We'll evaluate that relationship rather than adding tables without a clear requirement.
 
-// Part 4
-
 
 # Module 2 — Lesson 2.12, Part 4: Review the Complete Database Schema
 
@@ -478,7 +475,6 @@ A few decisions remain:
 - Recommendations: We should decide whether recommendations store text only or also reference a career, skill, or learning resource.
 
 
-// Part 5
 # Module 2 — Lesson 2.12, Part 5: Normalization Check & Final Database Schema
 
 Welcome to the final part of Lesson 2.12! 🎯
