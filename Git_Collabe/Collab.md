@@ -762,3 +762,33 @@ Stage 16 → GitHub Actions/CI-CD
 ```
 
 **The most useful next step is to actually perform Stage 1–4 with your real repository and Niraj's GitHub account**, so you'll experience exactly what happens on both computers.
+
+## If you have problem in the Pull Request view it.
+
+A **Pull Request (PR)** is a request to merge changes from one branch into another.
+
+For example:
+
+```text
+feature/authentication  →  main
+```
+
+It means: “I changed `feature/authentication`; please review it and merge it into `main`.”
+
+A PR lets you:
+
+- Review the exact code changes
+- Discuss implementation before merging
+- Run automated tests
+- Prevent broken or unapproved code from reaching `main`
+
+**“Compare & pull request”** is simply GitHub offering to create a PR after you push your feature branch. GitHub has already detected that `feature/authentication` differs from `main`, so this button opens a page for reviewing and confirming the merge.
+
+You could also create it manually, but the button is just a shortcut. You can then:
+
+1. Confirm `main` is the destination branch.
+2. Confirm `feature/authentication` contains the source changes.
+3. Add a title and description.
+4. Create and submit the PR.
+
+The PR does **not merge the code immediately**. It opens a review phase. Someone with merge permission reviews and eventually clicks **Merge pull request**.
