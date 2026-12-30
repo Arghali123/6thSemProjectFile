@@ -13,11 +13,11 @@ We'll follow this learning sequence:
 | 4.7    | [**SidebarModule**](Module4.7.md)              | Dashboard sidebar                   |
 | 4.8    | [**Axios**](Module4.8.md)                  | Communicating with Spring Boot      |
 | 4.9    | [**API Service Layer**](Module4.9.md)      | Centralized API requests            |
-| 4.10   | Form Handling          | Login and registration forms        |
-| 4.11   | Protected Routes       | Authentication-based navigation     |
-| 4.12   | Error Handling         | Managing API and application errors |
-| 4.13   | Loading States         | Loading indicators and UX           |
-| 4.14   | Frontend Integration   | Connecting frontend with backend    |
+| 4.10   | [**Form Handling**](Module4.10.md)         | Login and registration forms        |
+| 4.11   | [**Protected Routes**](Module4.11.md)       | Authentication-based navigation     |
+| 4.12   | [**Error Handling**](Module4.12.md)         | Managing API and application errors |
+| 4.13   | [**Loading States**](Module4.13.md)        | Loading indicators and UX           |
+| 4.14   | [**Frontend Integration**](Module4.14.md)   | Connecting frontend with backend    |
 
 
 
